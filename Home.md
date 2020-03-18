@@ -1,1 +1,1 @@
-Welcome to the lg-dns wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the lg-dns wiki!
